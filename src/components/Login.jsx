@@ -44,7 +44,7 @@ export default function Login() {
       <div className="w-full max-w-md bg-white border border-slate-200 rounded-2xl shadow-sm p-8">
         <div className="mb-6">
           <span className="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-sky-100 text-sky-700">
-            Pamsimas Tirta Makmur
+            Pamsimas Tirta Makmur 2
           </span>
           <h1 className="text-2xl font-bold text-slate-900 mt-3">
             Masuk ke Sistem
